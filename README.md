@@ -7,6 +7,7 @@
 ## About me
 I'm a versatile software engineer and game developer, quite fond of developing tools *for developers* so they can make amazing things. Always exploring new tech and developing new software.
 
+<!--
 ## Some of my preffered tools and skillsets, by preference
 
 **Programming Languages**
@@ -92,6 +93,7 @@ I'm a versatile software engineer and game developer, quite fond of developing t
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rodriguesarrais&theme=dracula&show_icons=true" />
 </a>
 -->
+
 ## Where to find me...
 
 [![Linkedin](https://img.shields.io/badge/-rodriguesarrais-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/rodriguesarrais/)](https://www.linkedin.com/in/rodriguesarrais/)

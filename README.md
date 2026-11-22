@@ -1,11 +1,17 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rodriguesarrais&label=Profile%20views&color=0e75b6&style=flat" alt="rodriguesarrais" /> </p>
 
-<h3 align="center">Hi! I'm Eric, a passionate developer from Brazil!</h3>
+<h3 align="center">Hi! I'm Eric!</h3>
 
 <!--<img src="https://github.com/user-attachments/assets/ae4b737c-1f99-404d-be8a-3732062ebaba" alt="hello-world"> -->
 
 ## About me
-I'm a versatile software engineer and game developer, quite fond of developing tools *for developers* so they can make amazing things. Always exploring new tech and developing new software.
+I'm a software engineer from Brazil, interested in SWE, DevOps, and developer tooling. 
+
+Preffered Stacks:
+- Golang
+- Python
+- Java
+
 
 <!--
 ## Some of my preffered tools and skillsets, by preference

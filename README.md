@@ -5,13 +5,13 @@
 <!--<img src="https://github.com/user-attachments/assets/ae4b737c-1f99-404d-be8a-3732062ebaba" alt="hello-world"> -->
 
 ## About me
-I'm a software engineer from Brazil, interested in SWE, DevOps, and developer tooling. 
+I'm a software engineer from Brazil, interested in SWE, Game Development, and developer tooling. 
 
 Preffered Stacks:
-- Golang
 - Python
 - Java
-
+- TypeScript
+- C++
 
 <!--
 ## Some of my preffered tools and skillsets, by preference
